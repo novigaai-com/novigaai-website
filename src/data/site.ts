@@ -42,7 +42,7 @@ export const navigation: NavItem[] = [
         items: [
           { label: "Case Management", href: "/products/case-management", description: "End-to-end ICSR processing, coding and narrative generation" },
           // { label: "Case Intake & Triage", href: "/products/case-intake", description: "Multi-source intake with E2B(R2/R3) validation and P1–P4 triage" },
-          // { label: "Literature Intelligence", href: "/products/literature-intelligence", description: "Automated screening of PubMed, OpenAlex and trial registries" },
+          { label: "Literature Intelligence", href: "/products/literature-intelligence", description: "Automated screening of PubMed, OpenAlex and trial registries" },
           // { label: "Partner Intake", href: "/products/partner-intake", description: "Partner and distributor safety data exchange through one gateway" },
           { label: "Regulatory Reporting", href: "/products/regulatory-reporting", description: "PSUR/PBRER, CIOMS, RMP and expedited deadline management" },
         ],
@@ -62,7 +62,7 @@ export const navigation: NavItem[] = [
         //  { label: "Safety Analytics", href: "/products/safety-analytics", description: "Portfolio dashboards, trends, KPIs and AI safety briefings" },
           { label: "AI Agents & Automation", href: "/products/ai-agents", description: "Orchestrated agents with evidence and human approval gates" },
           { label: "Evidence Graph", href: "/products/evidence-graph", description: "Drug–target–pathway–disease knowledge with provenance" },
-          //{ label: "Social Media Intelligence", href: "/products/social-media-intelligence", description: "Digital safety listening, PII scrubbing and signal extraction" },
+          { label: "Social Media Intelligence", href: "/products/social-media-intelligence", description: "Digital safety listening, PII scrubbing and signal extraction" },
         ],
       },
       // {
